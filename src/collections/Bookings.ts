@@ -44,6 +44,12 @@ export const Bookings: CollectionConfig = {
       },
     },
     {
+  name: 'repairs',
+  type: 'relationship',
+  relationTo: 'repairs',
+  hasMany: true,
+},
+    {
       name: 'name',
       type: 'text',
       required: true,
